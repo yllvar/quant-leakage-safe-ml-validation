@@ -1,0 +1,6 @@
+should:
+  - "My ML model gets 78% accuracy with random K-fold on daily bars — suspicious?"
+  - "Design purged CV for these features"
+should_not:
+  - "Run a walk-forward param search for my MA rule"
+  - "Explain overfitting simply"
